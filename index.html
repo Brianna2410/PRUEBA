@@ -1,89 +1,121 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TechNova Store</title>
-<link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova Store</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
 <div id="container">
 
-<header id="header">
-<div id="logo">
-<img src="img/logo.png" alt="logo">
-<a href="#">TechBrianna Store</a>
-</div>
-</header>
+    <header id="header">
+        <div id="logo">
+            <img src="img/logo.png" alt="Logo">
+            <div>
+                <h1>TechNova Store</h1>
+                <p>Tecnología para tu futuro</p>
+            </div>
+        </div>
+    </header>
 
-<nav id="menu">
-<ul>
-<li><a href="#">Inicio</a></li>
-<li><a href="#">Portátiles</a></li>
-<li><a href="#">Gaming</a></li>
-<li><a href="#">Accesorios</a></li>
-<li><a href="#">Ofertas</a></li>
-</ul>
-</nav>
+    <nav id="menu">
+        <ul>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Portátiles</a></li>
+            <li><a href="#">Gaming</a></li>
+            <li><a href="#">Celulares</a></li>
+            <li><a href="#">Accesorios</a></li>
+            <li><a href="#">Ofertas</a></li>
+        </ul>
+    </nav>
 
-<div id="content">
+    <div id="content">
 
-<aside id="lateral">
+        <aside id="lateral">
 
-<div class="block_aside">
+            <div class="card-login">
+                <h3>Acceso Clientes</h3>
 
-<h3>Acceso Clientes</h3>
+                <form>
+                    <label>Correo electrónico</label>
+                    <input type="email" placeholder="correo@ejemplo.com">
 
-<form>
+                    <label>Contraseña</label>
+                    <input type="password" placeholder="********">
 
-<label>Email</label>
-<input type="email">
+                    <input type="submit" value="Ingresar">
+                </form>
 
-<label>Contraseña</label>
-<input type="password">
+                <ul>
+                    <li>Mis pedidos</li>
+                    <li>Soporte técnico</li>
+                    <li>Garantías</li>
+                </ul>
+            </div>
 
-<input type="submit" value="Ingresar">
+        </aside>
 
-</form>
+        <main id="central">
 
-</div>
+            <h2>Productos Destacados</h2>
 
-</aside>
+            <div class="products">
 
-<div id="central">
+                <div class="product">
+                    <img src="img/portatil.png">
+                    <h3>Portátil HP Victus</h3>
+                    <p>$3.200.000</p>
+                    <a href="#" class="button">Comprar</a>
+                </div>
 
-<h1>Productos Destacados</h1>
+                <div class="product">
+                    <img src="img/mouse.png">
+                    <h3>Mouse Gamer RGB</h3>
+                    <p>$140.000</p>
+                    <a href="#" class="button">Comprar</a>
+                </div>
 
-<div class="product">
-<img src="img/portatil.png">
-<h2>Portátil HP Victus</h2>
-<p>$3.200.000</p>
-<a href="#" class="button">Comprar</a>
-</div>
+                <div class="product">
+                    <img src="img/teclado.png">
+                    <h3>Teclado Mecánico</h3>
+                    <p>$280.000</p>
+                    <a href="#" class="button">Comprar</a>
+                </div>
 
-<div class="product">
-<img src="img/mouse.png">
-<h2>Mouse Gamer RGB</h2>
-<p>$140.000</p>
-<a href="#" class="button">Comprar</a>
-</div>
+                <div class="product">
+                    <img src="img/audifonos.png">
+                    <h3>Audífonos Bluetooth</h3>
+                    <p>$220.000</p>
+                    <a href="#" class="button">Comprar</a>
+                </div>
 
-<div class="product">
-<img src="img/teclado.png">
-<h2>Teclado Mecánico</h2>
-<p>$280.000</p>
-<a href="#" class="button">Comprar</a>
-</div>
+                <div class="product">
+                    <img src="img/celular.png">
+                    <h3>Samsung Galaxy S25</h3>
+                    <p>$4.500.000</p>
+                    <a href="#" class="button">Comprar</a>
+                </div>
 
-</div>
+                <div class="product">
+                    <img src="img/monitor.png">
+                    <h3>Monitor Gamer 27"</h3>
+                    <p>$1.100.000</p>
+                    <a href="#" class="button">Comprar</a>
+                </div>
 
-</div>
+            </div>
 
-<footer id="footer">
-<p>Desarrollado por Brianna Serrato © 2026</p>
-</footer>
+        </main>
+
+    </div>
+
+    <footer id="footer">
+        <p>Programación Web • Universidad Libre • Brianna Serrato © 2026</p>
+    </footer>
 
 </div>
 
